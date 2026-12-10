@@ -1,11 +1,10 @@
-# Hi, I'm Dmitry — Junior ML & AI Engineer
+# Hi, I'm Dmitry D. — ML & AI Engineer
 
-**Junior ML / AI Engineer** · Building RAG systems, LLM pipelines, and Python backends  
-<sub>Based in Saint Petersburg · Open to Junior ML / AI Engineer roles (remote or office)</sub>
+**ML / AI Engineer** · Building RAG systems, LLM pipelines, and Python backends  
+<sub> Open to ML / AI Engineer roles (remote or office)</sub>
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/your_handle)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:durapovd@yandex.ru)
-![Location](https://img.shields.io/badge/Location-Saint%20Petersburg-555?style=flat&logo=googlemaps&logoColor=white)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/drpvd)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:drpvd@yandex.ru)
 
 ---
 
@@ -78,10 +77,10 @@ Asynchronous ETL pipeline that collects text streams, filters duplicates, extrac
 ## 🚀 Currently
 
 - Building a modular **RAG + Evaluation** service and practicing ML pipelines on **Kaggle**.
-- **Open to Junior ML / AI Engineer roles** — remote or Saint Petersburg.
+- **Open to ML / AI Engineer roles**
 
 ---
 
 ## 💬 Let's talk
 
-**Hiring a Junior ML / AI Engineer?** I'm based in Saint Petersburg and open to full-time roles or internships. I focus on building clean Python backends, data pipelines, and applied LLM/ML solutions. Reach me via [Telegram](https://t.me/drpvd) or [Email](mailto:durapovd@yandex.ru) — I reply quickly.
+**Hiring a ML / AI Engineer?** I'm open to full-time roles. I focus on building clean Python backends, data pipelines, and applied LLM/ML solutions. Reach me via [Telegram](https://t.me/drpvd) or [Email](mailto:drpvd@yandex.ru)
