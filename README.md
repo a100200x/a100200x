@@ -1,32 +1,44 @@
-⚡ Engineering Philosophy & Focus
+· RAG systems, LLM pipelines, and Python backends
 
-I bridge the gap between ML experiments and production — building end-to-end data pipelines, evaluating LLM systems, and deploying models as fast, containerized Python microservices.
-• 🧠 Applied AI & LLMs: Designing hallucination-resistant RAG architectures (hybrid search, semantic reranking), structured data extraction, AI agents (tool calling, MCP), and automated evaluation pipelines (LLM-as-a-Judge).
-• 📊 Classic ML & NLP: End-to-end tabular modeling, feature engineering, gradient boosting, and text classification with a strict focus on business metrics and data leakage prevention.
-• ⚙️ Production & MLOps: Turning models into reliable, observable services using FastAPI, PostgreSQL, Docker, and automated CI/CD pipelines.
+About me
 
-🚀 Featured Projects (In Active Development)
+I build applied ML and LLM applications — RAG pipelines, tabular ML models, and Python backends that turn raw data into working services.
+My focus is on practical engineering: clean data preprocessing, proper model evaluation without data leakage, and wrapping inference into reliable FastAPI services deployed with Docker. I prefer simple, reproducible solutions that solve concrete problems over over-engineered demos.
+Most of my work sits on the same stack: Python + PyTorch / CatBoost + Hugging Face + FastAPI + PostgreSQL + Docker.
 
-
-Production-grade Q&A system over unstructured technical docs. Combines dense vector search + BM25, cross-encoder reranking, strict citation grounding, and an automated LLM-as-a-Judge metric suite.
-Python PyTorch HuggingFace Qdrant FastAPI Docker
-	Full-cycle ML pipeline from raw SQL data extraction and feature engineering to CatBoost/LightGBM hyperparameter tuning, SHAP interpretability, and real-time REST API inference.
-Python CatBoost scikit-learn SHAP PostgreSQL FastAPI
-Asynchronous pipeline that scrapes, deduplicates, classifies, and summarizes high-volume text streams via LLM APIs with structured JSON validation and CI/CD deployment.
-Python LLM API Asyncio SQLite/Postgres GitHub Actions
-	Currently exploring multi-agent workflows, model quantization (ONNX / vLLM), and Kaggle tabular/NLP competitions.
-MLOps ONNX Linux pytest Git
+Featured projects
 
 
-🛠️ Tech Stack
+Document RAG Assistant — in progress
 
+Q&A service over unstructured documents with hybrid search (dense embeddings + BM25), cross-encoder reranking, and strict source citations. Includes an automated LLM-as-a-Judge evaluation pipeline to track answer faithfulness and prevent hallucinations.
+RAG · Hybrid Search · PyTorch · Hugging Face · Qdrant · FastAPI · Docker
 
-AI, Machine Learning & NLP
+Tabular Predictive Model & API — in progress
 
+End-to-end machine learning pipeline on structured data: exploratory data analysis, feature engineering, CatBoost / LightGBM benchmarking with k-fold cross-validation, SHAP feature importance, and a containerized REST API for real-time inference.
+CatBoost · scikit-learn · Pandas · SHAP · FastAPI · PostgreSQL
 
-Backend, Databases & Vector Stores
+Automated LLM Content & Data Pipeline — in progress
 
+Asynchronous ETL pipeline that collects text streams, filters duplicates, extracts structured JSON data via LLM APIs, and routes results automatically. Deployed on Linux VPS with CI/CD.
+Python · LLM API · Pydantic · Asyncio · PostgreSQL · Docker · GitHub Actions
 
-MLOps, DevOps & Infrastructure
+Tech stack
 
-📊 GitHub Activity
+AI / ML
+
+Backend & Databases
+
+DevOps & Tooling
+
+GitHub stats
+
+Currently
+
+• Building a modular RAG + Evaluation service and practicing ML pipelines on Kaggle.
+• Open to Junior ML / AI Engineer roles — remote or Saint Petersburg.
+
+Let's talk
+
+Hiring a Junior ML / AI Engineer? I'm based in Saint Petersburg and open to full-time roles or internships. I focus on building clean Python backends, data pipelines, and applied LLM/ML solutions. Reach me via Telegram or Email — I reply quickly.
