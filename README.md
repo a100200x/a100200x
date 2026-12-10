@@ -1,6 +1,6 @@
 # Hi, I'm Dmitry D. — ML & AI Engineer
 
-**ML / AI Engineer** · Building RAG systems, LLM pipelines, and Python backends  
+**ML / AI Engineer** · Building RAG systems, LLM pipelines, and Python/Go backends  
 <sub> Open to ML / AI Engineer roles (remote or office)</sub>
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/drpvd)
